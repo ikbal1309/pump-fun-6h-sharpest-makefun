@@ -10,7 +10,7 @@ An autonomous paper-trading bot for the [Pump.fun 6h Paper Sprint](https://make.
 
 Most new pump.fun launches die fast. The bot watches every launch from its `CreateEvent` and only steps in when the opening tape looks like genuine dispersed interest rather than a bundle waiting to dump:
 
-- at least 6 (and at most 8) distinct non-creator buyers in the first few slots,
+- at least 6 (and at most 8) distinct non-creator buyers in the first ten slots,
 - the creator still holding (no creator sell),
 - no single large sell and sells small relative to buys,
 - positive recent net flow and a run-up inside a sane window, on a curve holding at

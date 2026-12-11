@@ -65,7 +65,7 @@ export interface Params {
 
 export const DEFAULT_PARAMS: Params = {
   minAge: 0,
-  maxAge: 6,
+  maxAge: 10,
   stakeLamports: 60_000_000,
   minBuyLamports: 10_000_000,
   minRealSol: 2_000_000_000,
